@@ -13,6 +13,20 @@ Resolve any ticker, contract, or symbol to a single source of truth — across c
 
 ---
 
+## 🎫 Hackathon
+
+**PRISM is sponsoring with $5,000 in API credits!**
+
+| | |
+|---|---|
+| **Credits per participant** | $10 (1,000 API calls) |
+| **Total spots** | 500 — first come, first served |
+| **Redeem** | [prismapi.ai/hackathon](https://prismapi.ai/hackathon) |
+
+Get your code, redeem it, and start building with 100+ financial data tools (crypto, stocks, DeFi, macro, predictions, sports, and more). Works out of the box with the [PRISM MCP Server](https://github.com/Strykr-Prism/PRISM-MCP-Server) for Claude Desktop, Cursor, and any MCP-compatible client.
+
+---
+
 ## What is PRISM?
 
 Before your agent can trade, it needs to know what it's looking at. PRISM sits between perception and action.
